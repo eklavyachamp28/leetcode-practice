@@ -16,3 +16,7 @@ mvn test
 | 347 | Top K Frequent Elements | counting + min-heap of size k | O(n log k) |
 
 Solutions live in `src/main/java/problems`, tests in `src/test/java/problems`. I add problems as I solve them.
+
+## Run one problem’s tests
+
+Use `mvn -Dtest=SolutionsTest#twoSum test` to run only the Two Sum test. Use `mvn -B test` for the full suite, matching CI. Both commands use JDK 21.
