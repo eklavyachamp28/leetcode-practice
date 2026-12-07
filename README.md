@@ -20,3 +20,7 @@ Solutions live in `src/main/java/problems`, tests in `src/test/java/problems`. I
 ## Run one problem’s tests
 
 Use `mvn -Dtest=SolutionsTest#twoSum test` to run only the Two Sum test. Use `mvn -B test` for the full suite, matching CI. Both commands use JDK 21.
+
+## Course Schedule input
+
+Each prerequisite pair is `[course, prerequisite]` using zero-based course IDs. For example, `[[1, 0], [2, 1]]` with three courses is feasible, while `[[1, 0], [0, 1]]` with two courses contains a cycle.
