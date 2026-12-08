@@ -24,3 +24,7 @@ Use `mvn -Dtest=SolutionsTest#twoSum test` to run only the Two Sum test. Use `mv
 ## Course Schedule input
 
 Each prerequisite pair is `[course, prerequisite]` using zero-based course IDs. For example, `[[1, 0], [2, 1]]` with three courses is feasible, while `[[1, 0], [0, 1]]` with two courses contains a cycle.
+
+## LRU Cache contract
+
+Capacity must be positive. A missing key returns `-1`. Reading or updating an existing key makes it most recently used, so a subsequent insertion at capacity evicts the least recently used remaining key.
