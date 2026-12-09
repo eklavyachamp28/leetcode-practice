@@ -1,16 +1,24 @@
 package problems;
 
-/** LeetCode 3 - Longest Substring Without Repeating Characters. Sliding window with last-seen index table. O(n). */
+import java.util.HashMap;
+import java.util.Map;
+import java.util.PrimitiveIterator;
+
+/** LeetCode 3 - Sliding window over Unicode code points. O(n) time. */
 public class LongestSubstringWithoutRepeating {
     public int lengthOfLongestSubstring(String s) {
-        int[] last = new int[128];
-        java.util.Arrays.fill(last, -1);
-        int best = 0, start = 0;
-        for (int i = 0; i < s.length(); i++) {
-            char c = s.charAt(i);
-            if (c < 128 && last[c] >= start) start = last[c] + 1;
-            if (c < 128) last[c] = i;
-            best = Math.max(best, i - start + 1);
+        Map<Integer, Integer> last = new HashMap<>();
+        int best = 0;
+        int start = 0;
+        int index = 0;
+        PrimitiveIterator.OfInt codePoints = s.codePoints().iterator();
+        while (codePoints.hasNext()) {
+            Integer previous = last.put(codePoints.nextInt(), index);
+            if (previous != null && previous >= start) {
+                start = previous + 1;
+            }
+            best = Math.max(best, index - start + 1);
+            index++;
         }
         return best;
     }

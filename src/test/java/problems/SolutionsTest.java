@@ -44,6 +44,8 @@ class SolutionsTest {
         assertEquals(3, s.lengthOfLongestSubstring("abcabcbb"));
         assertEquals(1, s.lengthOfLongestSubstring("bbbbb"));
         assertEquals(3, s.lengthOfLongestSubstring("pwwkew"));
+        assertEquals(1, s.lengthOfLongestSubstring("éé"));
+        assertEquals(2, s.lengthOfLongestSubstring("😀a😀"));
         assertEquals(0, s.lengthOfLongestSubstring(""));
     }
 

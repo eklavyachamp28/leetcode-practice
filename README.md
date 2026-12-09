@@ -9,7 +9,7 @@ mvn test
 | # | Problem | Approach | Complexity |
 |---|---|---|---|
 | 1 | Two Sum | one-pass hash map | O(n) |
-| 3 | Longest Substring Without Repeating Characters | sliding window + last-seen table | O(n) |
+| 3 | Longest Substring Without Repeating Characters | sliding window + last-seen map | O(n) |
 | 56 | Merge Intervals | sort by start, sweep | O(n log n) |
 | 146 | LRU Cache | hash map + doubly linked list | O(1) per op |
 | 207 | Course Schedule | Kahn's topological sort | O(V+E) |
