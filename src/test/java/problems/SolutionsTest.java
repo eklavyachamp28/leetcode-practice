@@ -33,6 +33,9 @@ class SolutionsTest {
 
     @Test
     void mergeIntervals() {
+        int[][] unsorted = {{5, 7}, {1, 3}, {2, 6}};
+        assertArrayEquals(new int[][]{{1, 7}}, new MergeIntervals().merge(unsorted));
+        assertArrayEquals(new int[][]{{5, 7}, {1, 3}, {2, 6}}, unsorted);
         int[][] r = new MergeIntervals().merge(new int[][]{{1, 3}, {2, 6}, {8, 10}, {15, 18}});
         assertArrayEquals(new int[][]{{1, 6}, {8, 10}, {15, 18}}, r);
         assertArrayEquals(new int[][]{{1, 5}}, new MergeIntervals().merge(new int[][]{{1, 4}, {4, 5}}));
