@@ -13,6 +13,8 @@ class SolutionsTest {
         assertArrayEquals(new int[]{0, 1}, new TwoSum().twoSum(new int[]{2, 7, 11, 15}, 9));
         assertArrayEquals(new int[]{1, 2}, new TwoSum().twoSum(new int[]{3, 2, 4}, 6));
         assertThrows(IllegalArgumentException.class, () -> new TwoSum().twoSum(new int[]{1, 2}, 10));
+        assertThrows(IllegalArgumentException.class,
+                () -> new TwoSum().twoSum(new int[]{Integer.MIN_VALUE, -1}, Integer.MAX_VALUE));
     }
 
     @Test
