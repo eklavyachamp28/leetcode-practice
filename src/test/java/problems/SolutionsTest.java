@@ -18,6 +18,17 @@ class SolutionsTest {
     }
 
     @Test
+    void updatingAnExistingCacheEntryRefreshesItsRecency() {
+        LruCache cache = new LruCache(2);
+        cache.put(1, 10);
+        cache.put(2, 20);
+        cache.put(1, 11);
+        cache.put(3, 30);
+        assertEquals(-1, cache.get(2));
+        assertEquals(11, cache.get(1));
+    }
+
+    @Test
     void lruCache() {
         LruCache c = new LruCache(2);
         c.put(1, 1);
