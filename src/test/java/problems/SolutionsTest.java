@@ -78,5 +78,6 @@ class SolutionsTest {
         assertTrue(cs.canFinish(2, new int[][]{{1, 0}}));
         assertFalse(cs.canFinish(2, new int[][]{{1, 0}, {0, 1}}));
         assertTrue(cs.canFinish(4, new int[][]{{1, 0}, {2, 1}, {3, 2}}));
+        assertFalse(cs.canFinish(5, new int[][]{{1, 0}, {3, 4}, {4, 3}}));
     }
 }
